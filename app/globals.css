@@ -1,0 +1,113 @@
+@import "leaflet/dist/leaflet.css";
+@import "tailwindcss";
+*{
+  box-sizing:border-box;
+}
+html,
+body{
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes floatSlow {
+
+  0% {
+
+    transform: translateY(0px) translateX(0px);
+
+  }
+
+  50% {
+
+    transform: translateY(-20px) translateX(10px);
+
+  }
+
+  100% {
+
+    transform: translateY(0px) translateX(0px);
+
+  }
+
+}
+
+@keyframes floatSlowReverse {
+
+  0% {
+
+    transform: translateY(0px) translateX(0px);
+
+  }
+
+  50% {
+
+    transform: translateY(15px) translateX(-12px);
+
+  }
+
+  100% {
+
+    transform: translateY(0px) translateX(0px);
+
+  }
+
+}
+
+@keyframes pulseSoft {
+
+  0% {
+
+    opacity: 0.45;
+
+    transform: scale(1);
+
+  }
+
+  50% {
+
+    opacity: 0.7;
+
+    transform: scale(1.05);
+
+  }
+
+  100% {
+
+    opacity: 0.45;
+
+    transform: scale(1);
+
+  }
+
+}
+
+.city-bg-grid {
+
+  background-image:
+
+    linear-gradient(rgba(139, 92, 246, 0.06) 1px, transparent 1px),
+
+    linear-gradient(90deg, rgba(139, 92, 246, 0.06) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+
+}
+
+.blob-one {
+
+  animation: floatSlow 10s ease-in-out infinite;
+
+}
+
+.blob-two {
+
+  animation: floatSlowReverse 12s ease-in-out infinite;
+
+}
+
+.blob-three {
+
+  animation: pulseSoft 8s ease-in-out infinite;
+
+}
+ 
